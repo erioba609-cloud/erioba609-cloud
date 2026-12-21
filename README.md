@@ -88,7 +88,7 @@ I am committed to:
 
 ## Connect With Me
 
-- **GitHub:** https://github.com/YOUR_USERNAME
+- **GitHub:** https://github.com/erioba609-cloud
 - **LinkedIn:** Add your LinkedIn profile
 - **Location:** Mombasa, Kenya
 - **Field of Study:** Information Technology
